@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting to fact-find</title>
+<meta name="description" content="Play a mortgage meeting and watch the fact-find fill in. Every answer keeps the moment it was said.">
+<meta property="og:title" content="Meeting to fact-find">
+<meta property="og:description" content="Play a mortgage meeting and watch the fact-find fill in. Every answer keeps the moment it was said.">
+<meta property="og:image" content="https://juantorres29.github.io/meeting-to-fact-find/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314493a'/%3E%3Crect x='7' y='13' width='18' height='7' fill='%23ffe566'/%3E%3C/svg%3E">
+<link rel="preload" href="atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <h1>Meeting to fact‑find</h1>
+    <p class="lead">Play a meeting and watch the form fill in. Click the time next to an answer to hear it.</p>
+    <nav class="cases" aria-label="Cases"></nav>
+    <label for="template">Fact-find template</label>
+    <select id="template"></select>
+    <p class="fine">The clients are invented and the voices are synthetic. Your changes are saved in this browser. <button data-reset="1">Start again</button></p>
+  </aside>
+  <section class="meet" aria-label="The meeting">
+    <div class="player">
+      <div class="row"><button class="main" id="play">Play from the start</button><button class="second" id="all" hidden>Show it all</button><button class="second speed" id="speed" aria-label="Speed">1×</button></div>
+      <div class="track"><div aria-hidden="true"></div><input type="range" id="seek" min="0" step="0.1" aria-label="Moment of the meeting"></div>
+      <p class="time"><span id="now">0:00</span><span id="end"></span></p>
+    </div>
+    <ol class="talk" tabindex="0" aria-label="Transcript"></ol>
+  </section>
+  <main class="work">
+    <p class="paper"></p>
+    <div class="head">
+      <label>Stage<select id="stage"></select></label>
+      <button class="step" id="step"></button>
+      <span class="tools"><button class="second" data-print="1">Print</button><button class="second" id="export" data-export="1"></button></span>
+    </div>
+    <dl class="sums"></dl>
+    <div class="tabs" role="tablist"></div>
+    <div class="panel" role="tabpanel" tabindex="-1"></div>
+  </main>
+</div>
+<audio id="audio" preload="auto"></audio>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
